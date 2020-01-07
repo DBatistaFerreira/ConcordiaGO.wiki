@@ -37,10 +37,13 @@
 ***
 
 * Daniel Batista-Ferreira
+> Software Architecture Document
 * Dariush Noorzada
+> User Interfaces Document
 * Daniel Wiktorczyk
 * Bernard Claveau
 * Jake Bedard
+> DevOps
 * Nick Eliopoulos 
 * Waqar Qureshi
 * Michael Teolis
