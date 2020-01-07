@@ -22,7 +22,7 @@
 
 > Responsible for design and architectural decisions for all back end code, database, and testing. Will be responsible for database related matters. Will help develop the back end of the application. Will help Team Lead with meetings and help organize all back end related tickets. Document Writing.
 
-## Developer
+### Developer
 * Bernard Claveau
 * Jake Bedard
 * Nick Eliopoulos 
