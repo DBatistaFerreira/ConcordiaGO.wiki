@@ -1,3 +1,6 @@
+
+***
+
 # Roles
 
 ***
@@ -17,6 +20,8 @@
 * Nick Eliopoulos 
 * Waqar Qureshi
 * Michael Teolis
+
+***
 
 # Individual Responsibilities 
 ***
