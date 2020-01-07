@@ -1,5 +1,7 @@
 # Navigation
 
+[Home](https://github.com/Pwnagebird/ConcordiaGO/wiki)
+
 [Project Information](https://github.com/Pwnagebird/ConcordiaGO/wiki/Project-Information)
 
 [Project Setup](https://github.com/Pwnagebird/ConcordiaGO/wiki/Project-Setup)
