@@ -1,5 +1,7 @@
 # Roles
 
+***
+
 ## Team Lead
 * Daniel Batista-Ferreira
 
@@ -17,3 +19,4 @@
 * Michael Teolis
 
 # Individual Responsibilities 
+***
