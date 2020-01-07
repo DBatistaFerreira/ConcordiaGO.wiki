@@ -1,4 +1,4 @@
-# Menu
+# Navigation
 
 [Project Information](https://github.com/Pwnagebird/ConcordiaGO/wiki/Project-Information)
 
