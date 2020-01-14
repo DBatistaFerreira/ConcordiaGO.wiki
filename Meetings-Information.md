@@ -14,6 +14,11 @@ Duration: 1.5hr
 At the beginning of the sprint, we all sit down as a group and plan our entire sprint. The entire team agrees to complete a set of product backlog items. We assign people their tasks, and set a level of difficulty for each task. Planning poker. 
 
 
+### Sprint PO Meeting - Everyone & PO
+
+Duration: 45min
+At the beginning of the sprint, we meet with our PO to discuss UI and UX details, present the mockups and working prototype, and prioritize functionality.  
+
 ### Sprint Retrospective - Everyone
 
 Duration: 1hr
