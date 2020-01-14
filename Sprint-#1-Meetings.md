@@ -8,6 +8,10 @@
 * Also to **prioritize ****accessibility options**
 * Can add management, User profiles, business metrics, and more! Sky the limit
 
+
+***
+
+
 ## Transcript
 
 Monday, 13th January, 2020
@@ -62,26 +66,24 @@ Scribe: Daniel Wiktorczyk
 > Priority: the algo, mandatory req, interested in seeing accessibility as a research task! 
 > VERY OPEN to explore other features!
 
-Get attention, think we have the potential! ! Seem to be v organized, good experience, 
+> Get attention, think we have the potential! ! Seem to be v organized, good experience, 
 
-	Login, google caladner, IS sign in NEEDED? 
-Make a dummy user! Don’t need to ask every user to sign into google
-Make profile for each user…? For managers later on
-Priotiize accessibility
-Customize diff things for each user? Extra stuff
-Getting close to elevator, track location height, change floor, option for user to see diff steps: first take elevators, hich path? Stairs, esculators? Visible in diff view
-JUST SUPPORT Concordia supplied svl maps!!!!! 
+* Login, google calendar, IS sign in NEEDED? 
+> Make a dummy user! Don’t need to ask every user to sign into google
+> Make profile for each user…? For managers later on
+> Prioritize accessibility
+> Customize diff things for each user? Extra stuff
+> Getting close to elevator, track location height, change floor, option for user to see diff steps: first take elevators, which path? Stairs, escalators? Visible in diff view
+> JUST SUPPORT Concordia supplied svl maps!!!!! 
 
-Support more details on each floor later!
-Having 2 fixed views, 
-Offline access to initial and final view of where to go
-More easy for you to implement by refereshing views when going in out of buildings? View changes? Also NICE. User friendly
+> Support more details on each floor later!
+> Having 2 fixed views, 
+> Offline access to initial and final view of where to go
+> More easy for you to implement by refereshing views when going in out of buildings? View changes? Also NICE. User friendly
 
-Hard to implement? API is tough? We can only use 2 separate views to reduce complexity
+> Hard to implement? API is tough? We can only use 2 separate views to reduce complexity
 
-Discuss views as we implement it, adding layers, overlays, 
-Prototypes are the best for PO
-Wireframes are ok if not so many details
-Wants clickable protoypes
-
-
+> Discuss views as we implement it, adding layers, overlays, 
+> Prototypes are the best for PO
+> Wireframes are ok if not so many details
+> Wants clickable protoypes
