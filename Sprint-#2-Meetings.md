@@ -1,8 +1,9 @@
 # PO Meeting Notes 
 March 2nd, 2020
 
-Review of Sprint 
-Teacher’s presentation 
+- Review of Sprint 
+- Teacher’s presentation 
+
 -	Better to see Epics
 -	Wants to check these
 -	Adding 
@@ -28,7 +29,7 @@ Epic 2
 -	Can you disable same building navigation outside, ! related to are you in a building point?
 -	We say it will be non-existent when sprint 3’s indoor directions come in
 
-“everything looks well managed, good teamwork”
-Review of sprint 3 plan: indoor + start next class 
-Next meet Monday 23rd (3 weeks) 
+- “everything looks well managed, good teamwork”
+- Review of sprint 3 plan: indoor + start next class 
+- Next meet Monday 23rd (3 weeks) 
 
